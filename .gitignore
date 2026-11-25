@@ -1,0 +1,10 @@
+.env
+*.env
+__pycache__/
+.ipynb_checkpoints/
+course_material/*.pdf
+mytutor_data/app_topic_cache.json
+mytutor_data/app_prompt_log.csv
+llm.py
+course_config.py
+*.zip
