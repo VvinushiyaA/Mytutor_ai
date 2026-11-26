@@ -1,0 +1,275 @@
+{
+ "BWL38": {
+  "task": "Erkläre in deinen eigenen Worten, was Effektivität und Effizienz bedeuten und wie du sie unterscheidest.",
+  "key_points": [
+   {
+    "id": "KP1",
+    "text": "Effektivität ist die Beurteilung der Leistungswirksamkeit der eingesetzten Ressourcen.",
+    "section": "BWL38.43",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Effizienz ist die Beurteilung der Beziehung zwischen erbrachter Leistung und Ressourceneinsatz.",
+    "section": "BWL38.43",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Die Produktivität ist die Messgrösse für die Effizienz.",
+    "section": "BWL38.43",
+    "keywords": []
+   }
+  ],
+  "key_points_v9": [
+   {
+    "id": "KP1",
+    "text": "Effektivität bedeutet, dass das mit den eingesetzten Ressourcen angestrebte Ergebnis erreicht wird, etwa eine gewünschte Leistungswirkung oder ein Markterfolg.",
+    "section": "BWL38.43",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Effizienz bedeutet, dass eine Leistung möglichst rationell, also mit wenig bzw. passendem Ressourceneinsatz, erbracht wird.",
+    "section": "BWL38.43",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Der Unterschied liegt darin, dass Effektivität die Zielerreichung bzw. Wirkung betrachtet, während Effizienz das Verhältnis von erbrachter Leistung zu eingesetzten Ressourcen betrachtet.",
+    "section": "BWL38.43",
+    "keywords": []
+   }
+  ]
+ },
+ "BWL39": {
+  "task": "Erkläre in eigenen Worten, was ein Modell ist und wozu du es im Unternehmenskontext einsetzen kannst.",
+  "key_points": [
+   {
+    "id": "KP1",
+    "text": "Ein Modell ist ein vereinfachtes Bild der Wirklichkeit; es hilft, komplizierte Zusammenhänge zu verstehen, indem nur wichtige Aspekte einbezogen und Wichtiges von Unwichtigem unterschieden wird.",
+    "section": "BWL39.5",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Ein Modell gibt einen Gesamtüberblick über ein Themengebiet, ermöglicht eine ganzheitliche Sicht, verhindert blinde Flecken und dient der Orientierung in einer fremden Umgebung.",
+    "section": "BWL39.5",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Ein Modell vermittelt eine bestimmte Sichtweise: Wenn alle dieselben Begriffe und dieselbe Sicht verwenden, erleichtert dies die Kommunikation.",
+    "section": "BWL39.5",
+    "keywords": []
+   },
+   {
+    "id": "KP4",
+    "text": "In komplexen und dynamischen Umwelten leisten Modelle als leistungsfähige Orientierungshilfe einen Beitrag, damit Manager wirksam entscheiden und handeln können.",
+    "section": "BWL39.7",
+    "keywords": []
+   }
+  ],
+  "key_points_v9": [
+   {
+    "id": "KP1",
+    "text": "Ein Modell ist ein vereinfachtes Bild der Wirklichkeit: Es reduziert komplizierte Zusammenhänge auf die wesentlichen Aspekte und trennt Wichtiges von Unwichtigem, um das Verständnis zu erleichtern.",
+    "section": "BWL39.5",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Im Unternehmenskontext dient ein Modell als Orientierungshilfe, um sich in dynamischer Komplexität zurechtzufinden und wirksam entscheiden zu können – Management ist im Kern Komplexitätsreduktion.",
+    "section": "BWL39.7",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Ein Modell bietet einen Gesamtüberblick über ein Themengebiet, der eine ganzheitliche Sicht ermöglicht und blinde Flecken verhindert.",
+    "section": "BWL39.5",
+    "keywords": []
+   }
+  ]
+ },
+ "BWL40": {
+  "task": "Erkläre die drei Ansätze der Unternehmensethik und erläutere kurz die Unterschiede zwischen ihnen.",
+  "key_points": [
+   {
+    "id": "KP1",
+    "text": "Instrumentalistische Unternehmensethik nutzt ethisches Verhalten als Instrument zur Gewinnerzielung oder als Risikomanagement.",
+    "section": "BWL40.9",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Karitative Unternehmensethik fokussiert primär auf Gewinnmaximierung und spendet Teile des Gewinns nachträglich für karitative Zwecke.",
+    "section": "BWL40.10",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Integrative Unternehmensethik bezieht ethische Überlegungen von Anfang an und bedingungslos in das unternehmerische Handeln ein.",
+    "section": "BWL40.11",
+    "keywords": []
+   }
+  ],
+  "key_points_v9": [
+   {
+    "id": "KP1",
+    "text": "Die Unternehmensethik kennt drei Ansätze: die instrumentalistische, die karitative und die integrative Unternehmensethik.",
+    "section": "BWL40.8",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Jeder Ansatz gibt dem ethischen Handeln eine andere Rolle: instrumentalistisch dient Ethik als Mittel zur Gewinn- und Risikosicherung; karitativ steht die unmittelbare Gewinnmaximierung im Vordergrund, Ethik kommt erst als nachträgliche Spende; integrativ werden ethische Überlegungen von Anfang an und bedingungslos in alle unternehmerischen Entscheidungen einbezogen, inklusive der Meidung fragwürdiger Geschäftsfelder und der Mitverantwortung für Standartsetzungen.",
+    "section": "BWL40.9–11",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Der entscheidende Unterschied liegt im Zeitpunkt und Verbindlichkeit, zu dem Ethik in die Entscheidungsfindung einfliesst: als nachgeordnetes Mittel, als freiwilliges Zugeständnis nach der Gewinnerzielung oder als durchgängiges, bedingungsloses Handlungsprinzip.",
+    "section": "BWL40.9–11",
+    "keywords": []
+   }
+  ]
+ },
+ "BWL48": {
+  "task": "Erkläre in deinen eigenen Worten, was das magische Dreieck der Materialwirtschaft beschreibt und warum es als 'magisch' bezeichnet wird.",
+  "key_points": [
+   {
+    "id": "KP1",
+    "text": "Beschreibt das Verhältnis von Kapitalbindung und Lagerunterhalt, Beschaffungskosten und Lieferbereitschaft.",
+    "section": "BWL48.7",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Das Dreieck wird «magisch» genannt, weil sich dabei Zielkonflikte ergeben.",
+    "section": "BWL48.7",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Verantwortliche müssen absehbare Zielkonflikte bedenken und je nach Situation Prioritäten setzen.",
+    "section": "BWL48.7",
+    "keywords": []
+   }
+  ]
+ },
+ "BWL42": {
+  "task": "Erkläre in eigenen Worten, was Ordnungsmomente sind und wie die drei Ordnungsmomente zusammenwirken.",
+  "key_points": [
+   {
+    "id": "KP1",
+    "text": "Ordnungsmomente geben dem organisationalen Alltagsgeschehen eine kohärente Form, richten es auf bestimmte Wirkungen aus und vermitteln Sinn durch Antworten auf die Fragen warum und wozu.",
+    "section": "BWL42.6",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Strategie erfüllt die Ausrichtungsfunktion (Erarbeitung von strategischem Orientierungswissen) und steht für die Frage: die richtigen Dinge tun.",
+    "section": "BWL42.7",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Koordination auf Grundlage der Strategie durch Strukturen steigert die unternehmerische Wertschöpfung durch Kohärenz und Feinabstimmung – die Dinge richtig tun.",
+    "section": "BWL42.7",
+    "keywords": []
+   },
+   {
+    "id": "KP4",
+    "text": "Kultur schafft einen gemeinsamen Sinneshorizont – deshalb die Dinge tun – und ist der dritte Grundsatz für die ökonomische Lebensfähigkeit des Unternehmens.",
+    "section": "BWL42.7",
+    "keywords": []
+   }
+  ],
+  "key_points_v9": [
+   {
+    "id": "KP1",
+    "text": "Ordnungsmomente geben dem organisationalen Alltagsgeschehen eine kohärente Form, richten die tägliche Arbeit auf bestimmte Wirkungen und Ergebnisse aus und vermitteln Sinn, indem sie die Fragen warum und wozu beantworten.",
+    "section": "BWL42.6",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Die drei Momente bauen aufeinander auf: Strategie legt fest, welche Dinge richtig sind (Was/Orientierung), Struktur koordiniert und feinstimmt die Umsetzung dieser Strategie (Wie/effiziente Arbeitsteilung), und Kultur stellt den gemeinsamen Sinneshorizont bereit, der erklärt, warum und wozu diese Dinge getan werden (Warum/Motivation).",
+    "section": "BWL42.7",
+    "keywords": []
+   }
+  ]
+ },
+ "BWL47": {
+  "task": "Erkläre du, was ein Prozess ist und wozu er im Unternehmen dient.",
+  "key_points": [
+   {
+    "id": "KP1",
+    "text": "Ein Prozess ist eine mehr oder weniger standardmässig vorgegebene, routinemässige und vernetzte Aufgabenabfolge im Unternehmen.",
+    "section": "BWL47.9",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Prozesse dienen direkt oder indirekt der Wertschöpfung und unterstützen den Vollzug spezifischer Aufgabenfelder.",
+    "section": "BWL47.9",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "In erster Näherung braucht es für die Prozessbeschreibung Anfang, Ende, Arbeitsschritte und mindestens eine Entscheidung; sonst ist es ein Verfahren.",
+    "section": "BWL47.10",
+    "keywords": []
+   },
+   {
+    "id": "KP4",
+    "text": "Man unterscheidet Führungsprozesse, Geschäftsprozesse und Unterstützungsprozesse, also organisierende, wertschöpfende und werterhaltende Prozesse.",
+    "section": "BWL47.14",
+    "keywords": []
+   }
+  ]
+ },
+ "BWL45b": {
+  "task": "Erkläre in eigenen Worten, wie man Innovationen nach Gegenstandsbereich, Veränderungsumfang und Neuheitsgrad unterscheidet.",
+  "key_points": [
+   {
+    "id": "KP1",
+    "text": "Gegenstandsbereich: Prozessinnovation, Produktinnovation, organisatorische Innovation und soziale Innovation bilden die vier Kategorien.",
+    "section": "BWL45b.6",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Veränderungsumfang: Man unterscheidet inkrementelle Innovation (z. B. iPhone 8) und radikale Innovation (z. B. iPad) sowie Basisinnovation (z. B. Dampfmaschine).",
+    "section": "BWL45b.6",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Neuheitsgrad: Die Skala reicht von Verbesserungsinnovation über Anpassungsinnovation und Imitation bis zur Scheininnovation.",
+    "section": "BWL45b.6",
+    "keywords": []
+   }
+  ],
+  "key_points_v9": [
+   {
+    "id": "KP1",
+    "text": "Nach dem Gegenstandsbereich wird unterschieden, WAS überhaupt innoviert wird: ein Produkt, ein Prozess, die Organisation oder die soziale Struktur im Unternehmen.",
+    "section": "BWL45b.6",
+    "keywords": []
+   },
+   {
+    "id": "KP2",
+    "text": "Nach dem Veränderungsumfang wird danach differenziert, WIE stark der Wandel ausfällt – also ob eine bestehende Lösung nur schrittweise (inkrementell) oder grundlegend neu (radikal) verändert wird.",
+    "section": "BWL45b.6",
+    "keywords": []
+   },
+   {
+    "id": "KP3",
+    "text": "Nach dem Neuheitsgrad wird eingeordnet, WIE NEU das Ergebnis tatsächlich ist: von einer völlig neuen Basisinnovation über Verbesserungs-, Anpassungs- und Zweckinnovationen bis hin zu Imitation und Scheininnovation.",
+    "section": "BWL45b.6",
+    "keywords": []
+   }
+  ]
+ }
+}
