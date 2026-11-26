@@ -19,7 +19,7 @@ LLM calls go through the course client `llm.py`.
         └── .streamlit/config.toml
 ```
 
-## Start on JupyterHub (recommended)
+## Start on JupyterHub (only if the hub offers a `/proxy/` address; the course hub in HS 2026 did not)
 
 1. Upload the `app` folder into `mytutor-ai/` (the folder `.streamlit` must be included).
 2. Open a terminal (File → New → Terminal):
