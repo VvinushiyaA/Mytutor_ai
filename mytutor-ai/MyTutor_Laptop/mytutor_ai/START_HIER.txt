@@ -1,0 +1,23 @@
+MyTutor AI auf dem Laptop starten
+=================================
+
+1. Diesen Ordner "mytutor_ai" an einen festen Ort legen, z. B. auf den Desktop.
+   (Den alten Ordner vorher umbenennen, z. B. in "mytutor_ai_alt".)
+
+2. Die Datei ".env" in diesem Ordner mit dem Editor oeffnen
+   (Rechtsklick -> Oeffnen mit -> Editor) und in der ersten Zeile
+   HIER_DEINEN_KEY_EINFUEGEN durch deinen Cluster-Key ersetzen (beginnt mit sk-).
+   Die Zeile sieht dann so aus:  BFH_LLM_API_KEY=sk-....
+   Speichern.
+
+3. BFH-VPN einschalten.
+
+4. Im Ordner "app" Doppelklick auf "start_windows.bat".
+   Das schwarze Fenster offen lassen. Die App oeffnet sich im Browser
+   (sonst: http://localhost:8501 eingeben).
+
+5. Pruefen: Einstellungen -> Prompt-Version V9, Modell qwen3.8-flash-next.
+
+Wichtig: Diesen Ordner NICHT auf GitHub hochladen und nicht weitergeben,
+weil in der .env dein Key steht. Fuer GitHub und die Abgabe gilt nur
+mytutor-ai_code.zip.

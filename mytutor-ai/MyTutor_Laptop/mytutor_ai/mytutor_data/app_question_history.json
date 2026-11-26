@@ -1,0 +1,15 @@
+{
+ "T1": {
+  "next": 6,
+  "asked": [
+   "Du verkaufst auf dem Flohmarkt selbstgebackene Guetzli für 1.- pro Stück und stehst sofort mit 50 Leuten in der Schlange. Erkläre in eigenen Worten, was dabei auf dem Markt passiert und was mit dem Preis geschieht.",
+   "Stell dir vor, dein Lieblingscafé bekommt einen günstigeren Liefervertrag für Kaffee. Das ist keine Preisänderung vom Café selbst. Was passiert mit der Angebotskurve und dem Marktpreis? Erkläre in eigenen Worten."
+  ]
+ },
+ "T3": {
+  "next": 3,
+  "asked": [
+   "Deine Freundin sagt: 'Place heisst einfach der Laden, wo man einkauft.' Erkläre ihr in eigenen Worten, warum das zu kurz greift."
+  ]
+ }
+}

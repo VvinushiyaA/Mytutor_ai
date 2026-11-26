@@ -1,0 +1,252 @@
+{
+ "_info": "Simuliertes Lernmaterial MyTutor AI (fiktiv, vom Team geschrieben). Im echten Einsatz ersetzen Moodle-Folien der Dozierenden dieses Material.",
+ "sections": {
+  "1.1": [
+   "Nachfrage",
+   "Die Nachfrage zeigt, welche Menge die Konsumenten zu verschiedenen Preisen kaufen wollen. Gesetz der Nachfrage: Steigt der Preis, sinkt die nachgefragte Menge (ceteris paribus). Die Nachfragekurve fällt."
+  ],
+  "1.2": [
+   "Angebot",
+   "Das Angebot zeigt, welche Menge die Produzenten zu verschiedenen Preisen verkaufen wollen. Steigt der Preis, steigt die angebotene Menge, weil sich die Produktion mehr lohnt. Die Angebotskurve steigt."
+  ],
+  "1.3": [
+   "Marktgleichgewicht",
+   "Im Schnittpunkt von Angebots- und Nachfragekurve liegen Gleichgewichtspreis und Gleichgewichtsmenge. Liegt der Preis darunter, wollen mehr Personen kaufen, als angeboten wird (Nachfrageüberschuss). Wer eine höhere Zahlungsbereitschaft hat, bietet mehr, und der Preis steigt. Liegt der Preis darüber, entsteht ein Angebotsüberschuss und der Preis sinkt."
+  ],
+  "1.4": [
+   "Bewegung vs. Verschiebung",
+   "Ändert sich nur der Preis des Gutes, bewegt man sich entlang der Kurve. Ändern sich andere Faktoren, verschiebt sich die ganze Kurve. Kommen zusätzliche Einheiten auf den Markt (das Angebot steigt), verschiebt sich die Angebotskurve nach rechts und der Gleichgewichtspreis sinkt. Wie stark er sinkt, hängt davon ab, wie gross die Verschiebung im Vergleich zur Nachfrage ist."
+  ],
+  "2.1": [
+   "Fixe und variable Kosten",
+   "Fixkosten sind unabhängig von der produzierten Menge (z. B. Miete, feste Löhne). Variable Kosten steigen mit der Menge (z. B. Material). Gesamtkosten = Fixkosten + variable Kosten pro Stück × Menge."
+  ],
+  "2.2": [
+   "Deckungsbeitrag",
+   "Deckungsbeitrag pro Stück = Verkaufspreis − variable Kosten pro Stück. Der Deckungsbeitrag ist noch kein Gewinn: Er deckt zuerst die Fixkosten. Erst was danach übrig bleibt, ist Gewinn."
+  ],
+  "2.3": [
+   "Break-even-Punkt",
+   "Der Break-even-Punkt ist die Menge, bei der der Erlös genau die Gesamtkosten deckt: Der Gewinn ist null, es gibt weder Gewinn noch Verlust. Break-even-Menge = Fixkosten / Deckungsbeitrag pro Stück."
+  ],
+  "2.4": [
+   "Beispiel Break-even",
+   "Fixkosten 20'000 CHF, Preis 50 CHF, variable Kosten 30 CHF pro Stück. Deckungsbeitrag = 20 CHF. Break-even-Menge = 20'000 / 20 = 1'000 Stück. Darüber macht das Unternehmen Gewinn, darunter Verlust."
+  ],
+  "3.1": [
+   "Product",
+   "Produktpolitik: Was wird angeboten? Leistung, Qualität, Design, Material, Marke, Verpackung und Service. Entscheidend ist der Nutzen für die Kundinnen und Kunden."
+  ],
+  "3.2": [
+   "Price",
+   "Preispolitik: Preisstrategie, Rabatte und Zahlungsbedingungen. Der Preis orientiert sich an den Kosten, an der Nachfrage und an der Konkurrenz und muss zur Positionierung des Produkts passen."
+  ],
+  "3.3": [
+   "Place",
+   "Distributionspolitik: Wie und wo kommt das Produkt zur Kundschaft? Vertriebskanäle (Online-Shop, Fachhandel, Direktvertrieb) und Logistik. Place bedeutet nicht nur Standort."
+  ],
+  "3.4": [
+   "Promotion und Abstimmung",
+   "Kommunikationspolitik: Werbung, Social Media, PR und Verkaufsförderung. Die vier Ps müssen aufeinander abgestimmt sein und zur Zielgruppe passen. Eine gute Massnahme ist konkret und begründet, warum sie die Zielgruppe erreicht, z. B. passt ein Dauerrabatt schlecht zu einem Premium-Produkt."
+  ],
+  "4.1": [
+   "Knappheit",
+   "Ressourcen wie Zeit und Geld sind knapp. Darum ist jede Entscheidung eine Wahl zwischen Alternativen."
+  ],
+  "4.2": [
+   "Definition",
+   "Opportunitätskosten sind der Nutzen der besten nicht gewählten Alternative. Gemeint ist nur die beste Alternative, nicht die Summe aller Alternativen. Sie sind keine Ausgabe, sondern entgangener Nutzen."
+  ],
+  "4.3": [
+   "Beispiel und Abwägung",
+   "Tom könnte am Abend drei Stunden Nachhilfe geben und 90 CHF verdienen oder ins Kino gehen. Geht er ins Kino, sind die entgangenen 90 CHF seine Opportunitätskosten. Eine Entscheidung ist trotzdem sinnvoll, wenn ihr Nutzen grösser ist als die Opportunitätskosten, auch wenn sich dieser Nutzen nicht direkt in Franken messen lässt."
+  ],
+  "4.4": [
+   "Abgrenzung",
+   "Versunkene Kosten (sunk costs) sind schon bezahlt und nicht rückgängig zu machen; für eine neue Entscheidung sind sie irrelevant. Opportunitätskosten dagegen schauen nach vorne: Was gebe ich auf, wenn ich mich jetzt so entscheide?"
+  ]
+ },
+ "topics": {
+  "T1": {
+   "name": "Angebot & Nachfrage",
+   "sections": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4"
+   ],
+   "task": "Situation: Ein beliebter Künstler gibt ein Konzert in Bern. Es gibt 2'000 Tickets, aber 10'000 Personen möchten eines kaufen.\nFragen: (a) Was bedeutet Angebot und was bedeutet Nachfrage in diesem Beispiel? (b) Warum könnten die Ticketpreise steigen? (c) Was könnte mit dem Preis passieren, wenn zusätzliche Tickets angeboten werden?",
+   "key_points": [
+    {
+     "id": "KP1",
+     "text": "Angebot = die 2'000 verfügbaren Tickets; Nachfrage = die 10'000 Personen, die ein Ticket kaufen wollen.",
+     "section": "1.1/1.2",
+     "keywords": []
+    },
+    {
+     "id": "KP2",
+     "text": "Die Nachfrage ist grösser als das Angebot (Nachfrageüberschuss); Personen mit höherer Zahlungsbereitschaft bieten mehr, darum steigt der Preis.",
+     "section": "1.3",
+     "keywords": [
+      "nachfrageüberschuss",
+      "zahlungsbereitschaft"
+     ]
+    },
+    {
+     "id": "KP3",
+     "text": "Zusätzliche Tickets = mehr Angebot: Die Angebotskurve verschiebt sich nach rechts, der Gleichgewichtspreis sinkt.",
+     "section": "1.4",
+     "keywords": [
+      "angebotskurve",
+      "verschiebt sich",
+      "verschiebung",
+      "gleichgewichtspreis"
+     ]
+    },
+    {
+     "id": "KP4",
+     "text": "Wie stark der Preis sinkt, hängt davon ab, wie viele Tickets dazukommen; solange die Nachfrage grösser bleibt, bleibt Druck nach oben.",
+     "section": "1.4",
+     "keywords": [
+      "wie stark",
+      "hängt davon ab, wie viele"
+     ]
+    }
+   ]
+  },
+  "T2": {
+   "name": "Kosten & Break-even",
+   "sections": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4"
+   ],
+   "task": "Situation: Ein Unternehmen verkauft T-Shirts für CHF 30 pro Stück. Die variablen Kosten betragen CHF 10 pro T-Shirt. Zusätzlich hat das Unternehmen monatliche Fixkosten von CHF 2'000.\nFragen: (a) Was sind Fixkosten und variable Kosten? (b) Was bedeutet der Break-even-Point? (c) Wie viele T-Shirts muss das Unternehmen verkaufen, damit es keinen Verlust mehr macht? (d) Erkläre, wie du auf deine Antwort gekommen bist.",
+   "key_points": [
+    {
+     "id": "KP1",
+     "text": "Fixkosten sind unabhängig von der Menge; variable Kosten steigen mit jeder produzierten Einheit.",
+     "section": "2.1",
+     "keywords": [
+      "unabhängig von der menge"
+     ]
+    },
+    {
+     "id": "KP2",
+     "text": "Deckungsbeitrag pro Stück = 30 − 10 = 20 CHF. Er ist noch kein Gewinn, sondern deckt zuerst die Fixkosten.",
+     "section": "2.2",
+     "keywords": [
+      "deckungsbeitrag"
+     ]
+    },
+    {
+     "id": "KP3",
+     "text": "Am Break-even-Punkt deckt der Erlös die Gesamtkosten: Gewinn = 0, weder Gewinn noch Verlust.",
+     "section": "2.3",
+     "keywords": [
+      "gewinn ist null",
+      "gewinn = 0",
+      "gewinn null",
+      "erlös = gesamtkosten"
+     ]
+    },
+    {
+     "id": "KP4",
+     "text": "Break-even-Menge = Fixkosten / Deckungsbeitrag = 2'000 / 20 = 100 T-Shirts.",
+     "section": "2.3",
+     "keywords": [
+      "2'000 / 20",
+      "2000/20",
+      "2'000/20",
+      "100 t-shirts"
+     ]
+    }
+   ]
+  },
+  "T3": {
+   "name": "Marketing-Mix (4 Ps)",
+   "sections": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4"
+   ],
+   "task": "Situation: Eine kleine Firma aus Zürich verkauft eine neue Trinkflasche aus recyceltem Material. Die Flasche kostet CHF 25. Sie wird im eigenen Onlineshop und in Sportgeschäften verkauft. Die Firma macht Werbung auf Instagram.\nFragen: (a) Was bedeuten die 4 Ps (Product, Price, Place, Promotion)? (b) Ordne die Informationen aus der Situation den 4 Ps zu. (c) Nenne eine Idee, wie die Firma eines der 4 Ps verbessern könnte.",
+   "key_points": [
+    {
+     "id": "KP1",
+     "text": "Bedeutung der 4 Ps: Product = Leistung und Kundennutzen, Price = Preispolitik, Place = Vertriebskanäle, Promotion = Kommunikation.",
+     "section": "3.1–3.4",
+     "keywords": [
+      "kundennutzen",
+      "preispolitik",
+      "kommunikationspolitik"
+     ]
+    },
+    {
+     "id": "KP2",
+     "text": "Zuordnung: recycelte Flasche = Product, CHF 25 = Price, Onlineshop und Sportgeschäfte = Place, Instagram = Promotion.",
+     "section": "3.1–3.4",
+     "keywords": []
+    },
+    {
+     "id": "KP3",
+     "text": "Place meint Vertriebskanäle, nicht nur den Ort.",
+     "section": "3.3",
+     "keywords": [
+      "vertriebskan",
+      "distribution"
+     ]
+    },
+    {
+     "id": "KP4",
+     "text": "Die Verbesserungsidee ist konkret und begründet, warum sie zur Zielgruppe und zu den anderen Ps passt (z. B. Nachhaltigkeit betonen).",
+     "section": "3.4",
+     "keywords": [
+      "zielgruppe",
+      "aufeinander abgestimmt",
+      "nachhaltig"
+     ]
+    }
+   ]
+  },
+  "T4": {
+   "name": "Opportunitätskosten",
+   "sections": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4"
+   ],
+   "task": "Situation: Lea ist Studentin. Am Samstag hat sie zwei Möglichkeiten: Sie kann im Café arbeiten und dabei CHF 120 verdienen, oder sie kann den ganzen Tag für ihre Prüfung am Montag lernen. Beides gleichzeitig geht nicht. Lea entscheidet sich fürs Lernen.\nFragen: (a) Was bedeutet der Begriff Opportunitätskosten? (b) Was sind Leas Opportunitätskosten in diesem Beispiel? (c) Warum kann es trotzdem sinnvoll sein, dass Lea lernt statt arbeitet?",
+   "key_points": [
+    {
+     "id": "KP1",
+     "text": "Opportunitätskosten = Nutzen der besten nicht gewählten Alternative (entgangener Nutzen, keine Ausgabe).",
+     "section": "4.2",
+     "keywords": [
+      "beste alternative",
+      "besten nicht gewählten",
+      "entgangen"
+     ]
+    },
+    {
+     "id": "KP2",
+     "text": "Leas Opportunitätskosten sind die entgangenen CHF 120 Lohn.",
+     "section": "4.3",
+     "keywords": []
+    },
+    {
+     "id": "KP3",
+     "text": "Lernen ist sinnvoll, wenn der Nutzen (bessere Note, Studium, Job) grösser ist als die Opportunitätskosten von CHF 120; der Nutzen ist nicht direkt in Franken messbar.",
+     "section": "4.3",
+     "keywords": [
+      "grösser als die opportunitätskosten",
+      "mehr wert als"
+     ]
+    }
+   ]
+  }
+ }
+}
