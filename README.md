@@ -20,7 +20,7 @@ mytutor-ai/
 │   ├── mytutor_core.py                   prompts and pipeline (diagnosis → stage in code → reply), final version V9
 │   ├── replay_usertests.py               Step 5b: re-grades the user-test answers with V8 and V9
 │   └── start_windows.bat / start_mac.command
-├── course_material/mytutor_material.json simulated course material (4 topics, 16 sections, tasks, key points)
+├── course_material/                     simulated course material (mytutor_material.json) and the BWL lecture slides (PDF)
 ├── mytutor_data/                         all saved data (see below)
 ├── docs/step1_interview_insights.md      interview findings → prompt rules
 └── requirements.txt
@@ -36,6 +36,9 @@ mytutor-ai/
 | `step4_human_rating.csv`, `step4_human_rating_key.csv` | blind human rating of 19 responses and the matching judge scores |
 | `app_sessions.csv`, `app_feedback.csv` | user tests of 22 November 2026 (P1–P6): every turn and the questionnaire |
 | `replay_v8_v9_qwen.csv`, `_gemma.csv`, `_gptoss.csv` | Step 5b: V8 vs. V9 on the user-test answers, three cluster models |
+| `app_prompt_log.csv` | every model call of the prototype during the user tests (prompt, output, tokens, latency) |
+| `app_prompt_log_step5b.csv` | every model call of the V8 vs. V9 comparison (Step 5b) |
+| `app_topic_cache.json` | questions and key points the app generated from the lecture slides (incl. the V9 key points) |
 | `step3_summary.md`, `step4_summary.md` | result tables, written by Part 12 of the notebook |
 
 ## How to reproduce
@@ -61,6 +64,5 @@ number reported in the paper from the saved data; no API key is needed.
 
 - No API keys are stored in this repository; `.env` files are ignored by git.
 - All interview and test participants are anonymised (S1–S4, experts 1–3, P1–P6).
-- The simulated course material was written by the team. The BWL lecture slides used in the prototype are **not**
-  included for copyright reasons; to use the slide topics, place the PDFs in `course_material/`
-  (named `BWL_KWnn_Topic.pdf`). For the same reason, the prompt log of the app, which contains slide text, is not included.
+- The simulated course material was written by the team. The BWL lecture slides in `course_material/` are used
+  with the permission of the lecturer; they remain the property of their author and may not be reused outside this course.
