@@ -463,7 +463,7 @@ def page_start():
     st.markdown(f'<div class="mt-grid three">{cards}</div>', unsafe_allow_html=True)
 
     st.markdown(f'<div class="mt-section">{tr("continue_h")}</div>', unsafe_allow_html=True)
-    recent = sorted(prog, key=lambda t: -prog[t]["sessions"])[:3]
+    recent = sorted((t for t in prog if t in core.TOPICS), key=lambda t: -prog[t]["sessions"])[:3]   # nur Themen, die geladen sind
     if not recent:
         st.caption(tr("continue_none"))
     for tid in recent:
