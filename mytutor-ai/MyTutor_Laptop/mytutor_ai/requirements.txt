@@ -1,4 +1,0 @@
-streamlit>=1.40
-openai
-pypdf>=4.0
-pandas
