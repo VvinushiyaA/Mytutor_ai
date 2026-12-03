@@ -23,6 +23,18 @@ if _course is None:
     raise FileNotFoundError("llm.py nicht gefunden. Auf dem Laptop: llm.py und course_config.py aus dem Kurs "
                             "in den Ordner mytutor_ai legen (siehe app/README_APP.md).")
 sys.path.insert(0, str(_course))
+
+# .env neben llm.py selbst einlesen, BEVOR die Modelle gewählt werden
+# (sonst wird ohne Key fälschlich Gemini gewählt). Bestehende Umgebungsvariablen haben Vorrang.
+for _envfile in (_course / ".env", _course / ".env.txt"):
+    if _envfile.exists():
+        for _line in _envfile.read_text(encoding="utf-8-sig", errors="ignore").splitlines():
+            _line = _line.strip()
+            if _line and not _line.startswith("#") and "=" in _line:
+                _k, _v = _line.split("=", 1)
+                os.environ.setdefault(_k.strip(), _v.strip().strip('"').strip("'"))
+        break
+
 import llm
 PROVIDER = "course"
 
@@ -38,7 +50,7 @@ _DEFAULT_CLUSTER = getattr(_cfg, "CLUSTER_PROBE_MODEL", CLUSTER_MODELS[0] if CLU
 # Projektordner mytutor-ai finden (der Ordner, in dem course_material/ liegt)
 ROOT = next((f for f in _SEARCH if (f / "course_material").is_dir()), Path.cwd())
 
-MODEL = os.environ.get("MYTUTOR_MODEL") or ("gemini-3.1-flash-lite" if HAS_GEMINI or not HAS_CLUSTER else _DEFAULT_CLUSTER)   # in der App unter Einstellungen änderbar
+MODEL = os.environ.get("MYTUTOR_MODEL") or ("gemini-3.1-flash-lite" if HAS_GEMINI else (_DEFAULT_CLUSTER or "gemini-3.1-flash-lite"))   # in der App unter Einstellungen änderbar
 COMPARE_MODELS = ("gemini-3.1-flash-lite",  # flash-lite, Generation 3.1
                   "gemini-3.5-flash-lite",  # flash-lite, Generation 3.5
                   "gemini-3.7-flash",       # flash, Generation 3.7
