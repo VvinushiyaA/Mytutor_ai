@@ -2,6 +2,4 @@
 **/*.env
 **/__pycache__/
 **/.ipynb_checkpoints/
-**/llm.py
-**/course_config.py
 *.zip
